@@ -49,6 +49,7 @@ cdnlive.myspirit.tv
 chanson-video.hostingradio.ru
 cityeden.catcast.tv
 company.fluid.stream
+containercinema.b-cdn.net
 cp1.server89.com
 d10cyxntpn0bwm.cloudfront.net
 d13bxksjj2abuy.cloudfront.net
@@ -156,6 +157,7 @@ live-sovsec-ref.cdnvideo.ru
 live-tolknews.cdnvideo.ru
 live-tvkrasnodar.cdnvideo.ru
 live-vgtrksmotrim.cdnvideo.ru
+live.antenna-tv.com
 live.kharkov-z.ru
 live.mediacdn.ru
 live.smotrim.ru
