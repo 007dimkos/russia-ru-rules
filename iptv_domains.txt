@@ -201,6 +201,7 @@ qazaqstantv-stream.qazcdn.com
 radioibiza.it
 radioshanson.ru
 radm.mediacdn.ru
+res.cloudinary.com
 rferl-ingest.akamaized.net
 river-3-343.rtbcdn.ru
 river-4-403.rtbcdn.ru
