@@ -85,7 +85,6 @@ fe-sib.svc.iptv.rt.ru
 fe-sth.svc.iptv.rt.ru
 fe-ural.svc.iptv.rt.ru
 fe-vlg.svc.iptv.rt.ru
-flussonic.mkpnet.ru
 flussonic.powernet.com.ru
 freshtv-live.ru
 fs.uplink.kz
