@@ -86,6 +86,7 @@ fe-sth.svc.iptv.rt.ru
 fe-ural.svc.iptv.rt.ru
 fe-vlg.svc.iptv.rt.ru
 flussonic.powernet.com.ru
+fr-01.smotret-televizor.sbs
 freshtv-live.ru
 fs.uplink.kz
 ftp.orbita.dn.ua
