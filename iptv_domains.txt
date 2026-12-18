@@ -12,7 +12,6 @@
 5929b138b139d.streamlock.net
 5d23269b3ec0c.streamlock.net
 5db313b643fd8.streamlock.net
-5f05e059699ae.streamlock.net
 5f22d76e220e1.streamlock.net
 abr.de1se01.v2beat.live
 air.tvk6.ru
@@ -28,7 +27,6 @@ bl.rutube.ru
 bl.video.matchtv.ru
 bozztv.com
 brics.bonus-tv.ru
-brodilo.tv
 bst.bratsk.ru
 bsttv.bonus-tv.ru
 catcast.tv
@@ -39,7 +37,6 @@ cdn-evacoder-tv.facecast.io
 cdn.1tvcrimea.ru
 cdn.ntv.ru
 cdn.powergroup.com.tr
-cdn.universmotri.ru
 cdn10.live-tv.cloud
 cdn2-static.ntv.ru
 cdn3.wowza.com
@@ -178,7 +175,6 @@ musichls.persiana.live
 muzzik-live.morescreens.com
 myradio24.org
 myspirit.tv
-n1.slavmir.tv
 ncdn.telewebion.ir
 ngtrk.dc.beltelecom.by
 noshls.persiana.live
@@ -315,7 +311,6 @@ s97982.cdn.ngenix.net
 sat.kharkiv.ua
 serv30.vintera.tv
 sevas.1tvcrimea.ru
-sezon.tv
 simf.1tvcrimea.ru
 sitv.ru
 social.tvp.pp.ru
@@ -325,7 +320,6 @@ sportsgrid-tribal.amagi.tv
 static.djagi.com
 static.goodgame.ru
 stream.ads.ottera.tv
-stream.almaz-media.tv
 stream.e2is.in
 stream.ecable.tv
 stream.fastlnk.ru
@@ -334,9 +328,8 @@ stream.novouralsk-news.ru
 stream.ntktv.ua
 stream.smotrim.ru
 stream.trafjam.ru
-stream.ztv.zp.ua
+stream.tvmtm.online
 stream0.tv41.ru
-stream01.bgu.ru
 streamcdnb1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net
 streamer103.neterra.tv
 streaming.astrakhan.ru
