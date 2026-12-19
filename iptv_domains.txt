@@ -156,6 +156,7 @@ live.antenna-tv.com
 live.kharkov-z.ru
 live.mediacdn.ru
 live.smotrim.ru
+live.stranafm.cdnvideo.ru
 live.zhanafm.kz
 live1.1tvcrimea.ru
 live2-aisttv.cdnvideo.ru
