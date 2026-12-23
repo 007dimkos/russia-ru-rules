@@ -82,6 +82,7 @@ fe-sib.svc.iptv.rt.ru
 fe-sth.svc.iptv.rt.ru
 fe-ural.svc.iptv.rt.ru
 fe-vlg.svc.iptv.rt.ru
+flussonic.mkpnet.ru
 flussonic.powernet.com.ru
 freshtv-live.ru
 fs.uplink.kz
@@ -299,7 +300,6 @@ rtpmedia-pull-hls.cdnvideo.ru
 s14131.cdn.ngenix.net
 s14553.cdn.ngenix.net
 s20441.cdn.ngenix.net
-s25617.cdn.ngenix.net
 s34351.cdn.ngenix.net
 s45177.cdn.ngenix.net
 s55766.cdn.ngenix.net
